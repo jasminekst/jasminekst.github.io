@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-11-29",
   "since": "2026-10-10",
-  "auto_total": 114,
+  "auto_total": 116,
   "outcomes": {
-    "filed": 94,
+    "filed": 96,
     "replaced": 10,
     "duplicate": 7,
     "zip": 3
@@ -14,7 +14,7 @@
     "not_course": 12,
     "temp": 4
   },
-  "automation_rate": 0.8321,
+  "automation_rate": 0.8345,
   "files_deleted": 0,
   "weeks": [
     {
@@ -50,6 +50,11 @@
     {
       "week": "2026-11-16",
       "auto": 3,
+      "flagged": 0
+    },
+    {
+      "week": "2026-11-23",
+      "auto": 2,
       "flagged": 0
     }
   ]
