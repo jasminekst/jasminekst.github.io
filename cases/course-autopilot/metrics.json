@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "since": "2026-10-10",
-  "auto_total": 116,
+  "auto_total": 118,
   "outcomes": {
-    "filed": 96,
+    "filed": 97,
     "replaced": 10,
-    "duplicate": 7,
+    "duplicate": 8,
     "zip": 3
   },
-  "flagged_total": 39,
+  "flagged_total": 40,
   "flag_reasons": {
-    "course_generic": 23,
+    "course_generic": 24,
     "not_course": 12,
     "temp": 4
   },
-  "automation_rate": 0.8345,
+  "automation_rate": 0.831,
   "files_deleted": 0,
   "weeks": [
     {
@@ -56,6 +56,11 @@
       "week": "2026-11-23",
       "auto": 2,
       "flagged": 0
+    },
+    {
+      "week": "2026-11-30",
+      "auto": 2,
+      "flagged": 1
     }
   ]
 }
